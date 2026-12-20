@@ -4,11 +4,11 @@
 
 ## 목적
 
-48×48 흑백 얼굴 사진을 보고 7가지 감정(angry, disgust, fear, happy, neutral, sad, surprise) 중 하나로 분류하는 CNN 모델을 만들고, 하이퍼파라미터를 바꿔 가며 성능을 개선한다.
+48×48 흑백 얼굴 사진을 보고 7가지 감정(angry, disgust, fear, happy, neutral, sad, surprise) 중 하나로 분류하는 CNN 모델을 만들고, 하이퍼파라미터를 바꿔 가며 성능 개선
 
-## 내 역할
+## 역할
 
-팀에서 코드 작성을 맡았고, 그중에서도 옵티마이저 비교 실험(RMSprop, Adam, SGD, Adagrad)을 주로 담당했다.
+코드 작성을 맡았고, 그중에서도 옵티마이저 비교 실험(RMSprop, Adam, SGD, Adagrad) 담당
 
 ## 데이터
 
